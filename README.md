@@ -1,9 +1,9 @@
 # LLM-Powered Resume Screener
 
 > **Project 2 of 3** in a production AI Engineering portfolio.  
-> Builds directly on [Project 1 — Multi-Turn Conversational Data Assistant](../multi-turn-data-assistant).
+> Builds directly on [Project 1 — Multi-Turn Conversational Data Assistant](https://github.com/yasaswinpalukuri/Multi-Turn-Conversational-Data-Assistant).
 
-![CI](https://github.com/YasaswinPalukuri/llm-resume-screener/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/YasaswinPalukuri/LLM-Powered-Resume-Screener/actions/workflows/ci.yml/badge.svg)
 
 A production-quality resume screening system that scores, ranks, and explains candidate resumes against job descriptions using a local LLM. Exposes a FastAPI microservice ready to plug into an n8n automation pipeline.
 
