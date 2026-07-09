@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pair_01",
+    "jd_type": "Senior Data Engineer",
+    "job_description": "Senior Data Engineer at Snowflake-based fintech startup. Required skills: Python (5+ years), dbt (3+ years), Snowflake, Apache Airflow, SQL, Git. Nice to have: Spark, Kafka, AWS, Kubernetes. Must have 5+ years total data engineering experience. Bachelor's degree in Computer Science or related field required. Responsibilities: design and maintain dbt models serving 100M+ rows, build Airflow DAGs for ETL pipelines, collaborate with analytics team on Snowflake warehouse optimisation.",
+    "resume_text": "Sarah Chen | sarah.chen@email.com\n\nEXPERIENCE\nSenior Data Engineer, Stripe (2020-2025, 5 years)\n- Designed 200+ dbt models on Snowflake processing 150M rows daily\n- Built Airflow DAGs reducing ETL latency by 45%\n- Migrated 3 legacy pipelines to Python-based ELT saving $120K/year\n- Led team of 4 engineers on Kafka streaming infrastructure\n\nData Engineer, Shopify (2018-2020, 2 years)\n- Built Python ETL pipelines on AWS Redshift\n- Wrote 50+ SQL stored procedures for reporting layer\n\nEDUCATION\nB.Sc Computer Science, University of Waterloo, 2018\n\nSKILLS\nPython, dbt, Snowflake, Airflow, SQL, Spark, Kafka, AWS, Git, Kubernetes",
+    "expected_score_min": 85,
+    "expected_score_max": 100,
+    "expected_recommendation": "Strong Yes",
+    "notes": "Strong match — all required skills present, 7 years experience, quantified impact"
+  },
+  {
+    "id": "pair_02",
+    "jd_type": "Senior Data Engineer",
+    "job_description": "Senior Data Engineer at Snowflake-based fintech startup. Required skills: Python (5+ years), dbt (3+ years), Snowflake, Apache Airflow, SQL, Git. Nice to have: Spark, Kafka, AWS, Kubernetes. Must have 5+ years total data engineering experience. Bachelor's degree in Computer Science or related field required. Responsibilities: design and maintain dbt models serving 100M+ rows, build Airflow DAGs for ETL pipelines, collaborate with analytics team on Snowflake warehouse optimisation.",
+    "resume_text": "Marcus Johnson | marcus.j@email.com\n\nEXPERIENCE\nData Engineer, Rogers Communications (2022-2025, 3 years)\n- Built Python ETL pipelines using pandas and SQLAlchemy\n- Wrote dbt models on BigQuery for marketing analytics\n- Created Airflow DAGs for daily data ingestion\n- Automated reporting saving 10 hours/week\n\nJunior Data Analyst, Bell Canada (2020-2022, 2 years)\n- Wrote SQL queries for business reporting\n- Maintained Excel dashboards for operations team\n\nEDUCATION\nB.Sc Information Technology, Ryerson University, 2020\n\nSKILLS\nPython, dbt, BigQuery, Airflow, SQL, pandas, Git",
+    "expected_score_min": 50,
+    "expected_score_max": 72,
+    "expected_recommendation": "Maybe",
+    "notes": "Partial match — dbt on BigQuery not Snowflake, only 3 years DE experience vs 5 required, limited quantified impact"
+  },
+  {
+    "id": "pair_03",
+    "jd_type": "Senior Data Engineer",
+    "job_description": "Senior Data Engineer at Snowflake-based fintech startup. Required skills: Python (5+ years), dbt (3+ years), Snowflake, Apache Airflow, SQL, Git. Nice to have: Spark, Kafka, AWS, Kubernetes. Must have 5+ years total data engineering experience. Bachelor's degree in Computer Science or related field required. Responsibilities: design and maintain dbt models serving 100M+ rows, build Airflow DAGs for ETL pipelines, collaborate with analytics team on Snowflake warehouse optimisation.",
+    "resume_text": "Tyler Brown | tyler.b@email.com\n\nEXPERIENCE\nFrontend Developer, Shopify (2023-2025, 2 years)\n- Built React components for merchant dashboard\n- Integrated REST APIs using JavaScript and TypeScript\n- Wrote unit tests with Jest\n\nWeb Developer, Freelance (2021-2023, 2 years)\n- Designed WordPress sites for small businesses\n- HTML, CSS, JavaScript development\n\nEDUCATION\nDiploma, Web Development, Centennial College, 2021\n\nSKILLS\nJavaScript, TypeScript, React, HTML, CSS, Git, WordPress",
+    "expected_score_min": 0,
+    "expected_score_max": 25,
+    "expected_recommendation": "No",
+    "notes": "Weak match — frontend developer with no data engineering, Python, SQL, or relevant tools"
+  },
+  {
+    "id": "pair_04",
+    "jd_type": "AI/ML Engineer",
+    "job_description": "AI/ML Engineer at Toronto AI startup. Required: Python (3+ years), PyTorch or TensorFlow, LangChain, FastAPI, MLflow, Docker. Nice to have: RAG pipelines, vector databases, fine-tuning LLMs, Kubernetes. Must have 3+ years ML engineering experience. Bachelor's or Master's degree in CS, Math, or Statistics. Responsibilities: build and deploy LLM-powered applications, maintain MLflow experiment tracking, design RAG pipelines with vector stores, expose models via FastAPI endpoints.",
+    "resume_text": "Priya Patel | priya.patel@email.com\n\nEXPERIENCE\nML Engineer, Cohere (2022-2025, 3 years)\n- Built RAG pipelines using LangChain and ChromaDB reducing hallucination by 38%\n- Deployed 5 FastAPI microservices serving 10K requests/day\n- Fine-tuned LLaMA-2 with LoRA achieving 91% accuracy on domain benchmark\n- Tracked 200+ experiments in MLflow, reducing retraining time by 50%\n\nData Scientist, TD Bank (2021-2022, 1 year)\n- Built XGBoost fraud detection model saving $2.3M annually\n- Deployed model via Flask API on AWS EC2\n\nEDUCATION\nM.Sc Machine Learning, University of Toronto, 2021\n\nSKILLS\nPython, PyTorch, TensorFlow, LangChain, FastAPI, MLflow, Docker, ChromaDB, AWS",
+    "expected_score_min": 85,
+    "expected_score_max": 100,
+    "expected_recommendation": "Strong Yes",
+    "notes": "Strong match — exact stack match, 4 years ML experience, strong quantified impact including LLM fine-tuning"
+  },
+  {
+    "id": "pair_05",
+    "jd_type": "AI/ML Engineer",
+    "job_description": "AI/ML Engineer at Toronto AI startup. Required: Python (3+ years), PyTorch or TensorFlow, LangChain, FastAPI, MLflow, Docker. Nice to have: RAG pipelines, vector databases, fine-tuning LLMs, Kubernetes. Must have 3+ years ML engineering experience. Bachelor's or Master's degree in CS, Math, or Statistics. Responsibilities: build and deploy LLM-powered applications, maintain MLflow experiment tracking, design RAG pipelines with vector stores, expose models via FastAPI endpoints.",
+    "resume_text": "Daniel Kim | daniel.k@email.com\n\nEXPERIENCE\nData Scientist, RBC (2023-2025, 2 years)\n- Built scikit-learn classification models for customer churn prediction\n- Wrote Python scripts for data cleaning and feature engineering\n- Created Jupyter notebooks for ad-hoc analysis\n- Presented results to business stakeholders\n\nResearch Assistant, York University (2021-2023, 2 years)\n- Published 1 paper on NLP text classification using BERT\n- Used PyTorch for model experiments\n\nEDUCATION\nB.Sc Statistics, York University, 2021\n\nSKILLS\nPython, scikit-learn, PyTorch, pandas, SQL, Jupyter",
+    "expected_score_min": 45,
+    "expected_score_max": 68,
+    "expected_recommendation": "Maybe",
+    "notes": "Partial match — has Python and PyTorch but missing LangChain, FastAPI, MLflow, Docker; data scientist not ML engineer"
+  },
+  {
+    "id": "pair_06",
+    "jd_type": "AI/ML Engineer",
+    "job_description": "AI/ML Engineer at Toronto AI startup. Required: Python (3+ years), PyTorch or TensorFlow, LangChain, FastAPI, MLflow, Docker. Nice to have: RAG pipelines, vector databases, fine-tuning LLMs, Kubernetes. Must have 3+ years ML engineering experience. Bachelor's or Master's degree in CS, Math, or Statistics. Responsibilities: build and deploy LLM-powered applications, maintain MLflow experiment tracking, design RAG pipelines with vector stores, expose models via FastAPI endpoints.",
+    "resume_text": "Kevin O'Brien | kevin.ob@email.com\n\nEXPERIENCE\nProject Manager, Deloitte (2021-2025, 4 years)\n- Managed 8 software delivery projects with budgets up to $2M\n- Coordinated cross-functional teams of 15+ people\n- Delivered projects 12% under budget on average\n- Created status reports and stakeholder presentations\n\nBusiness Analyst, CIBC (2019-2021, 2 years)\n- Gathered requirements for internal tools\n- Wrote user stories and acceptance criteria\n\nEDUCATION\nMBA, Rotman School of Management, 2019\nB.Comm, Queen's University, 2017\n\nSKILLS\nProject management, Agile, JIRA, Excel, PowerPoint, Stakeholder management",
+    "expected_score_min": 0,
+    "expected_score_max": 20,
+    "expected_recommendation": "No",
+    "notes": "Weak match — business/project management background, zero technical ML skills"
+  },
+  {
+    "id": "pair_07",
+    "jd_type": "Analytics Engineer",
+    "job_description": "Analytics Engineer at e-commerce company. Required: dbt (expert level), SQL (advanced), BigQuery or Snowflake, Looker or Tableau, Python (intermediate). Nice to have: Airflow, Spark, data modelling experience. Must have 3+ years analytics engineering experience. Bachelor's degree required. Responsibilities: own the dbt transformation layer, build Looker dashboards for C-suite, define data models and metrics layer, work with data analysts on self-serve tooling.",
+    "resume_text": "Aisha Williams | aisha.w@email.com\n\nEXPERIENCE\nAnalytics Engineer, Hootsuite (2021-2025, 4 years)\n- Owned 300+ dbt models on Snowflake powering $50M revenue reporting\n- Built 20 Looker dashboards used by 200+ business users daily\n- Reduced data model build time by 60% through incremental materialisation\n- Defined company-wide metrics layer using dbt metrics API\n\nData Analyst, Lululemon (2019-2021, 2 years)\n- Wrote advanced SQL queries on BigQuery for marketing attribution\n- Built Tableau dashboards for retail operations team\n\nEDUCATION\nB.Sc Mathematics, UBC, 2019\n\nSKILLS\nSQL, dbt, Snowflake, BigQuery, Looker, Tableau, Python, Airflow, Git",
+    "expected_score_min": 85,
+    "expected_score_max": 100,
+    "expected_recommendation": "Strong Yes",
+    "notes": "Strong match — expert dbt, exact tool stack, 6 years experience, strong quantified impact"
+  },
+  {
+    "id": "pair_08",
+    "jd_type": "Analytics Engineer",
+    "job_description": "Analytics Engineer at e-commerce company. Required: dbt (expert level), SQL (advanced), BigQuery or Snowflake, Looker or Tableau, Python (intermediate). Nice to have: Airflow, Spark, data modelling experience. Must have 3+ years analytics engineering experience. Bachelor's degree required. Responsibilities: own the dbt transformation layer, build Looker dashboards for C-suite, define data models and metrics layer, work with data analysts on self-serve tooling.",
+    "resume_text": "James Thompson | james.t@email.com\n\nEXPERIENCE\nData Analyst, Loblaw (2023-2025, 2 years)\n- Wrote SQL queries on Redshift for weekly sales reporting\n- Built Power BI dashboards for supply chain team\n- Started learning dbt through online courses (6 months experience)\n- Automated 3 manual Excel reports saving 5 hours/week\n\nBusiness Intelligence Analyst, Metro Inc (2021-2023, 2 years)\n- Created Excel and Tableau reports for store managers\n- Wrote basic SQL for data extracts\n\nEDUCATION\nB.Comm Business Analytics, HEC Montreal, 2021\n\nSKILLS\nSQL, Power BI, Tableau, Excel, Redshift, Python (beginner), dbt (beginner)",
+    "expected_score_min": 40,
+    "expected_score_max": 62,
+    "expected_recommendation": "Maybe",
+    "notes": "Partial match — SQL and Tableau present, but dbt beginner not expert, wrong BI tool (Power BI not Looker), no Snowflake/BigQuery"
+  },
+  {
+    "id": "pair_09",
+    "jd_type": "Analytics Engineer",
+    "job_description": "Analytics Engineer at e-commerce company. Required: dbt (expert level), SQL (advanced), BigQuery or Snowflake, Looker or Tableau, Python (intermediate). Nice to have: Airflow, Spark, data modelling experience. Must have 3+ years analytics engineering experience. Bachelor's degree required. Responsibilities: own the dbt transformation layer, build Looker dashboards for C-suite, define data models and metrics layer, work with data analysts on self-serve tooling.",
+    "resume_text": "Emma Tremblay | emma.t@email.com\n\nEXPERIENCE\nNetwork Engineer, Bell Canada (2022-2025, 3 years)\n- Configured Cisco routers and switches for enterprise clients\n- Maintained network uptime of 99.9% across 50 sites\n- Wrote Bash scripts for network monitoring automation\n- Led fibre optic installation project for 12 office locations\n\nIT Support Technician, Rogers (2020-2022, 2 years)\n- Resolved hardware and software issues for 500+ users\n- Maintained Windows Server environments\n\nEDUCATION\nDiploma, Network Administration, George Brown College, 2020\n\nSKILLS\nCisco, networking, Linux, Bash, Windows Server, CCNA certified",
+    "expected_score_min": 0,
+    "expected_score_max": 20,
+    "expected_recommendation": "No",
+    "notes": "Weak match — network engineering background with no analytics, SQL, dbt, or BI tool experience"
+  },
+  {
+    "id": "pair_10",
+    "jd_type": "AI/ML Engineer",
+    "job_description": "AI/ML Engineer at Toronto AI startup. Required: Python (3+ years), PyTorch or TensorFlow, LangChain, FastAPI, MLflow, Docker. Nice to have: RAG pipelines, vector databases, fine-tuning LLMs, Kubernetes. Must have 3+ years ML engineering experience. Bachelor's or Master's degree in CS, Math, or Statistics. Responsibilities: build and deploy LLM-powered applications, maintain MLflow experiment tracking, design RAG pipelines with vector stores, expose models via FastAPI endpoints.",
+    "resume_text": "Yasaswin Palukuri | yasaswin@email.com\n\nEXPERIENCE\nData Engineer, Lambton College (Jun 2024 - Aug 2024)\n- Built GPT-2 chatbot over TD Bank PDFs using Flask, React, AWS EC2, Docker\n- Designed retrieval pipeline reducing query response time by 35%\n- Deployed containerised application serving 500+ concurrent users\n\nSoftware Engineer Intern (Apr 2021 - May 2021)\n- Built ETL pipelines using Python, Tableau, AWS RDS\n- Automated data ingestion reducing manual effort by 70%\n\nEDUCATION\nGraduate Certificate, AI & Machine Learning, Lambton College, GPA 3.15\nB.Tech (Hons) Computer Science, KL University, GPA 3.56\nColumbia University ML Certificate\nAZ-400 Microsoft DevOps Engineer Expert\nIEEE ICICT 2023 Publication\n\nSKILLS\nPython, TensorFlow, LangChain, FastAPI, MLflow, Docker, ChromaDB, AWS, PySpark, SQL, Git, Streamlit, SHAP",
+    "expected_score_min": 60,
+    "expected_score_max": 78,
+    "expected_recommendation": "Yes",
+    "notes": "Your own resume against AI/ML Engineer JD — strong skills match, LLM project evidence, slightly below on years of experience"
+  }
+]

@@ -1,0 +1,12 @@
+# .dockerignore
+.venv
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.env
+chroma_db/
+*.log
+.git
+.gitignore
+README.md
